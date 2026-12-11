@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1193,
+  "structure": "umbrella",
+  "slug": "plumberdandenong-151",
+  "project": "plumbing-services-dandenong-red-flags-8c21583c67ab4a88d887029a2",
+  "parent_t1_ref": "plumberdandenong-002",
+  "node_role": "buffer",
+  "money_target": "plumberdandenong.au",
+  "primary_kw": "plumbing services dandenong red flags",
+  "intended_url": "https://sitesau.github.io/plumberdandenong-151/",
+  "tier": "T2",
+  "writeback_nonce": "e705a3f3a3d8519d",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/plumbing-services-dandenong-plumberdandenong-002/",
+      "anchor": "Plumbing Services Dandenong: A Practical Homeowner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
